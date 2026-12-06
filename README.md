@@ -6,6 +6,9 @@ The React UI, CSS, HTML, product artwork, MongoDB field names and all API URLs a
 - Storefront: https://calio-store.vercel.app
 - API health: https://shopverse-backend-u14r.onrender.com/api/health
 
+## Project documentation
+- [Download the project documentation (PDF)](docs/CALIO_Project_Documentation.pdf)
+
 ## Run in VS Code (Windows CMD)
 1. Stop the older frontend and backend (Ctrl+C). Extract the ZIP into its own folder, and open the folder containing package.json in VS Code.
 2. If you have a custom database connection or want to retain the previous JWT key, copy your old .env file into the new folder. Otherwise setup creates .env with the default local database atelier_shop. Never publish .env.
